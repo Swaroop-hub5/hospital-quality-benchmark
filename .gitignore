@@ -1,0 +1,21 @@
+# Python internals
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (very important to ignore these)
+venv/
+env/
+.env
+.venv/
+
+# IDE settings (optional, but keeps repo clean)
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Streamlit specific
+.streamlit/
